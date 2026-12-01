@@ -1,0 +1,9 @@
+.vs/
+out/
+build/
+*.exe
+*.pdb
+*.ilk
+*.obj
+CMakeCache.txt
+CMakeFiles/
